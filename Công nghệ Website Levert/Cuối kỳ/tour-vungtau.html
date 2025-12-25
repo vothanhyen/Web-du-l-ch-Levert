@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Vũng Tàu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar"><a href="index.html">Trang chủ</a><a href="all-tours.html">Tour nổi bật</a><a
+                href="services.html">Dịch vụ</a><a href="contact.html">Liên hệ</a><a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons"><i class="fas fa-search" id="search-btn"></i><i class="fas fa-bars" id="menu-btn"></i></div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Vũng Tàu - Biển xanh vẫy gọi</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/tour-vungtau.jfif" alt="Vung Tau" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Chỉ cách Sài Gòn 2 giờ di chuyển, Vũng Tàu là điểm hẹn cuối tuần lý tưởng với những cung đường
+                        ven biển tuyệt đẹp. Du khách sẽ được chinh phục Tượng Chúa Kitô Vua trên đỉnh núi Nhỏ để phóng
+                        tầm mắt ôm trọn thành phố, thăm Bạch Dinh cổ kính hay ngọn Hải đăng Vũng Tàu lâu đời. Tận hưởng
+                        làn gió biển mát rượi tại Bãi Sau, Bãi Trước và thưởng thức hải sản, bánh khọt nổi tiếng. Một
+                        chuyến đi nhẹ nhàng, thư thái nạp lại năng lượng sau những ngày làm việc căng thẳng.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Sài Gòn - Đồi Cừu - Nhận phòng Vũng Tàu - Tắm biển bãi sau.</p>
+                    <p><b>Ngày 2:</b> Tượng Chúa Kito Vua - Ngọn Hải Đăng - Mũi Nghinh Phong - Ăn hải sản.</p>
+                    <p><b>Ngày 3:</b> Bạch Dinh - Bến du thuyền Marina - Về Sài Gòn.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe du lịch máy lạnh</li>
+                        <li><i class="fas fa-check"></i> Khách sạn 3 sao gần biển</li>
+                        <li><i class="fas fa-check"></i> Ăn uống: Lẩu cá đuối, bánh khọt...</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">2.200.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Biển Vũng Tàu">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/tour-vungtau.jfif">
+                        <input type="hidden" name="price" value="2200000">
+
+                        <div class="input-box"><span>Ngày khởi hành</span><input type="date" name="date" required></div>
+                        <div class="input-box"><span>Số lượng khách</span><input type="number" name="guests" min="1"
+                                value="1"></div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tất cả Tour - LEVART</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="all-tours.html" style="color: var(--primary-color);">Tour nổi bật</a>
+            <a href="services.html">Dịch vụ</a>
+            <a href="contact.html">Liên hệ</a>
+            <a href="login.html" >Đăng nhập</a>
+        </nav>
+
+    </header>
+
+    <section class="products-container">
+        
+        <h1 class="heading">Khám phá <span>Mọi miền</span></h1>
+
+        <div class="product-layout">
+            
+            <aside class="filter-sidebar">
+    <h3><i class="fas fa-filter"></i> Lọc Tour</h3>
+    
+    <div class="filter-group">
+        <h4>Tìm theo tên</h4>
+        <input type="text" id="name-filter" placeholder="Nhập tên tour...">
+    </div>
+
+    <div class="filter-group">
+        <h4>Địa điểm</h4>
+        <select id="location-filter">
+            <option value="all">Tất cả</option>
+            <option value="mienbac">Miền Bắc</option>
+            <option value="mientrung">Miền Trung</option>
+            <option value="miennam">Miền Nam</option>
+        </select>
+    </div>
+    
+    <div class="filter-group">
+        <h4>Khoảng giá</h4>
+        <select id="price-filter">
+            <option value="all">Tất cả mức giá</option>
+            <option value="low">Dưới 2 triệu</option>
+            <option value="medium">Từ 2 - 4 triệu</option>
+            <option value="high">Trên 4 triệu</option>
+        </select>
+    </div>
+    
+    <button class="btn full-width" onclick="filterTours()">Áp dụng lọc</button>
+</aside>
+
+            <div class="tour-grid" id="tour-grid">
+                
+                <div class="box" data-location="mienbac" data-price="2500000">
+                    <div class="image">
+                        <img src="../Cuối kỳ/Image/tour-halong.webp" alt="">
+                        <div class="price">2.500.000đ</div>
+                    </div>
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Vịnh Hạ Long</h3>
+                        <p>Du thuyền 5 sao đẳng cấp quốc tế.</p>
+                        <a href="tour-detail.html" class="btn">Xem chi tiết</a>
+                    </div>
+                </div>
+
+                <div class="box" data-location="mientrung" data-price="3200000">
+                    <div class="image">
+                        <img src="../Cuối kỳ/Image/tour-hoian.jfif" alt="">
+                        <div class="price">3.200.000đ</div>
+                    </div>
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Đà Nẵng - Hội An</h3>
+                        <p>Thành phố đáng sống nhất Việt Nam.</p>
+                        <a href="tour-detaildn.html" class="btn">Xem chi tiết</a>
+                    </div>
+                </div>
+
+                <div class="box" data-location="miennam" data-price="1800000">
+                    <div class="image">
+                        <img src="../Cuối kỳ/Image/tour-dalat.jfif" alt="">
+                        <div class="price">1.800.000đ</div>
+                    </div>
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Đà Lạt</h3>
+                        <p>Thành phố ngàn hoa và sương mù.</p>
+                        <a href="tour-detaildl.html" class="btn">Xem chi tiết</a>
+                    </div>
+                </div>
+
+                <div class="box" data-location="mienbac" data-price="3500000">
+                    <div class="image">
+                        <img src="../Cuối kỳ/Image/tour-sapa.jfif" alt="">
+                        <div class="price">3.500.000đ</div>
+                    </div>
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Sapa - Fansipan</h3>
+                        <p>Chinh phục nóc nhà Đông Dương.</p>
+                        <a href="tour-sapa.html" class="btn">Xem chi tiết</a>
+                    </div>
+                </div>
+
+                <div class="box" data-location="miennam" data-price="5000000">
+                    <div class="image">
+                        <img src="../Cuối kỳ/Image/tour-phuquoc.jpg" alt="">
+                        <div class="price">5.000.000đ</div>
+                    </div>
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Đảo Ngọc Phú Quốc</h3>
+                        <p>Thiên đường nghỉ dưỡng biển xanh.</p>
+                        <a href="tour-phuquoc.html" class="btn">Xem chi tiết</a>
+                    </div>
+                </div>
+                 <div class="box" data-location="mientrung" data-price="2000000">
+                    <div class="image">
+                        <img src="../Cuối kỳ/Image/tour-hue.jpg" alt="">
+                        <div class="price">2.000.000đ</div>
+                    </div>
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i> Cố Đô Huế</h3>
+                        <p>Vẻ đẹp trầm mặc và cổ kính.</p>
+                        <a href="tour-hue.html" class="btn">Xem chi tiết</a>
+                    </div>
+                </div>
+                <div class="box" data-location="mienbac" data-price="1500000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-ninhbinh.jpg" alt="Ninh Binh">
+        <div class="price">1.500.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Tràng An - Ninh Bình</h3>
+        <p>Tuyệt tình cốc và di sản thiên nhiên thế giới.</p>
+        <a href="tour-ninhbinh.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mienbac" data-price="2800000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-hagiang.jfif" alt="Ha Giang">
+        <div class="price">2.800.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Hà Giang - Mã Pí Lèng</h3>
+        <p>Chinh phục cao nguyên đá và mùa hoa tam giác mạch.</p>
+        <a href="tour-hagiang.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mientrung" data-price="3500000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-quynhon.jpg" alt="Phu Yen">
+        <div class="price">3.500.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Quy Nhơn - Phú Yên</h3>
+        <p>Xứ sở hoa vàng trên cỏ xanh đầy nắng và gió.</p>
+        <a href="tour-quynhon.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mientrung" data-price="4200000">
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1520483601560-389dff434fdf?q=80&w=600" alt="Nha Trang">
+        <div class="price">4.200.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Nha Trang Biển Gọi</h3>
+        <p>Khám phá VinWonders và lặn ngắm san hô Hòn Mun.</p>
+        <a href="tour-nhatrang.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="miennam" data-price="1200000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-cantho.jfif" alt="Can Tho">
+        <div class="price">1.200.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Cần Thơ - Miền Tây</h3>
+        <p>Chợ nổi Cái Răng và vườn trái cây trĩu quả.</p>
+        <a href="tour-cantho.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="miennam" data-price="5500000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-condao.jfif" alt="Con Dao">
+        <div class="price">5.800.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Tâm linh Côn Đảo</h3>
+        <p>Về nguồn lịch sử và nghỉ dưỡng biển hoang sơ.</p>
+        <a href="tour-condao.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+<div class="box" data-location="mienbac" data-price="2500000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-halong.webp" alt="Ha Long">
+        <div class="price">2.500.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Vịnh Hạ Long</h3>
+        <p>Du thuyền 5 sao đẳng cấp quốc tế.</p>
+        <a href="tour-detail.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mienbac" data-price="1200000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-tamdaor.jfif" alt="Tam Dao">
+        <div class="price">1.200.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Tam Đảo - Vĩnh Phúc</h3>
+        <p>Săn mây thành phố mờ sương chỉ 2 ngày 1 đêm.</p>
+        <a href="tour-tamdao.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mienbac" data-price="3500000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-sapa.jfif" alt="Sapa">
+        <div class="price">3.500.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Sapa - Fansipan</h3>
+        <p>Chinh phục nóc nhà Đông Dương hùng vĩ.</p>
+        <a href="tour-sapa.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mienbac" data-price="4500000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-duthuyen.jfif" alt="Lan Ha">
+        <div class="price">4.500.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Du thuyền Lan Hạ</h3>
+        <p>Nghỉ dưỡng 3N2Đ trên du thuyền 6 sao sang trọng.</p>
+        <a href="tour-lanha.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mientrung" data-price="1900000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-hue.jpg" alt="Hue">
+        <div class="price">1.900.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Cố Đô Huế</h3>
+        <p>Khám phá nét đẹp trầm mặc và lăng tẩm vua chúa.</p>
+        <a href="tour-hue.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mientrung" data-price="3200000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-hoian.jfif" alt="Da Nang">
+        <div class="price">3.200.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Đà Nẵng - Hội An</h3>
+        <p>Thành phố đáng sống và phố cổ lung linh.</p>
+        <a href="tour-detail.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mientrung" data-price="2800000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-phongnha.jfif" alt="Phong Nha">
+        <div class="price">2.800.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Phong Nha - Kẻ Bàng</h3>
+        <p>Thám hiểm hang động kỳ vĩ nhất thế giới.</p>
+        <a href="tour-phongnha.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+
+<div class="box" data-location="miennam" data-price="1200000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-canthomt.jfif" alt="Can Tho">
+        <div class="price">1.200.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Cần Thơ - Miền Tây</h3>
+        <p>Trải nghiệm chợ nổi Cái Răng và miệt vườn.</p>
+        <a href="tour-cantho.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="miennam" data-price="1800000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-dalat.jfif" alt="Da Lat">
+        <div class="price">1.800.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Đà Lạt Mộng Mơ</h3>
+        <p>Thành phố ngàn hoa và sương mù lãng mạn.</p>
+        <a href="tour-detail.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="miennam" data-price="2200000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-vungtau.jfif" alt="Vung Tau">
+        <div class="price">2.200.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Biển Vũng Tàu</h3>
+        <p>Nghỉ dưỡng cuối tuần, thưởng thức hải sản tươi sống.</p>
+        <a href="tour-vungtau.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="miennam" data-price="5000000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-phuquoc.jpg" alt="Phu Quoc">
+        <div class="price">5.000.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Đảo Ngọc Phú Quốc</h3>
+        <p>Thiên đường nghỉ dưỡng biển xanh cát trắng.</p>
+        <a href="tour-phuquoc.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="miennam" data-price="5800000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-condao.jfif" alt="Con Dao">
+        <div class="price">5.800.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Tâm Linh Côn Đảo</h3>
+        <p>Bay thẳng Bamboo, viếng mộ cô Sáu linh thiêng.</p>
+        <a href="tour-condao.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mienbac" data-price="2800000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-hagiang.jfif" alt="Ha Giang">
+        <div class="price">2.800.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Hà Giang</h3>
+        <p>Mùa hoa tam giác mạch và cao nguyên đá.</p>
+        <a href="tour-hagiang.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+
+<div class="box" data-location="mientrung" data-price="3500000">
+    <div class="image">
+        <img src="../Cuối kỳ/Image/tour-quynhon.jpg" alt="Quy Nhon">
+        <div class="price">3.500.000đ</div>
+    </div>
+    <div class="content">
+        <h3><i class="fas fa-map-marker-alt"></i> Quy Nhơn - Phú Yên</h3>
+        <p>Xứ sở hoa vàng trên cỏ xanh đầy nắng và gió.</p>
+        <a href="tour-quynhon.html" class="btn">Xem chi tiết</a>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+<section class="footer">
+
+    <div class="box-container">
+
+        <div class="box">
+            <h3>LEVART TRAVEL</h3>
+            <p>Chúng tôi cam kết mang đến những trải nghiệm du lịch tuyệt vời nhất, khám phá vẻ đẹp tiềm ẩn của Việt Nam và thế giới.</p>
+            <div class="share">
+                <a href="#" class="fab fa-facebook-f"></a>
+                <a href="#" class="fab fa-twitter"></a>
+                <a href="#" class="fab fa-instagram"></a>
+                <a href="#" class="fab fa-linkedin"></a>
+            </div>
+        </div>
+
+        <div class="box">
+            <h3>LIÊN KẾT NHANH</h3>
+            <a href="index.html"> <i class="fas fa-arrow-right"></i> Trang chủ </a>
+            <a href="all-tours.html"> <i class="fas fa-arrow-right"></i> Tour nổi bật </a>
+            <a href="services.html"> <i class="fas fa-arrow-right"></i> Dịch vụ </a>
+            <a href="contact.html"> <i class="fas fa-arrow-right"></i> Liên hệ </a>
+            <a href="booking.html"> <i class="fas fa-arrow-right"></i> Đặt tour </a>
+        </div>
+
+        <div class="box">
+            <h3>THÔNG TIN LIÊN HỆ</h3>
+            <a href="#"> <i class="fas fa-phone"></i> +84 905 123 456 </a>
+            <a href="#"> <i class="fas fa-phone"></i> +84 236 333 444 </a>
+            <a href="#"> <i class="fas fa-envelope"></i> support@levart.com </a>
+            <a href="#"> <i class="fas fa-map-marker-alt"></i> 123 Đường Nguyễn Văn Linh, Đà Nẵng, Việt Nam </a>
+        </div>
+
+    </div>
+
+    <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>

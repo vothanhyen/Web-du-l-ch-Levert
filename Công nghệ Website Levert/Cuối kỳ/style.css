@@ -1,0 +1,998 @@
+/* --- Cài đặt chung --- */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #00b894; /* Màu xanh chủ đạo */
+    --secondary-color: #333;
+    --bg-color: #f9f9f9;
+    --box-shadow: 0 .5rem 1rem rgba(0,0,0,0.1);
+}
+
+* {
+    font-family: 'Be Vietnam Pro', sans-serif; /* Đổi tên font ở đây */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    transition: all .2s linear;
+}
+html {
+    font-size: 62.5%; /* 1rem = 10px */
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* --- Header --- */
+header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: #fff;
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: var(--box-shadow);
+}
+
+header .logo {
+    font-size: 2.5rem;
+    font-weight: bolder;
+    color: var(--secondary-color);
+}
+
+header .logo span {
+    color: var(--primary-color);
+}
+
+header .navbar a {
+    font-size: 1.7rem;
+    margin: 0 1.5rem; /* Căn đều khoảng cách giữa các chữ */
+    color: var(--secondary-color);
+}
+
+header .navbar a:hover {
+    color: var(--primary-color);
+}
+
+header .icons i {
+    font-size: 2.5rem;
+    margin-left: 1.5rem;
+    cursor: pointer;
+    color: var(--secondary-color);
+}
+
+header .icons i:hover {
+    color: var(--primary-color);
+}
+
+#menu-btn {
+    display: none; /* Ẩn menu mobile trên desktop */
+}
+
+/* --- Home Section --- */
+.home {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* Xếp dọc để chứa form search */
+    align-items: center;
+    justify-content: center;
+    background: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1600&auto=format&fit=crop') no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.home::before {
+    content: '';
+    position: absolute;
+    top:0; left:0; width:100%; height:100%;
+    background: rgba(0,0,0,0.4); /* Lớp phủ đen mờ */
+}
+
+.home .content {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 5rem;
+}
+
+.home .content h3 {
+    font-size: 4.5rem;
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 0 .3rem .5rem rgba(0,0,0,0.3);
+}
+
+.home .content p {
+    font-size: 2rem;
+    color: #eee;
+    padding: 1rem 0;
+}
+
+/* Nút bấm chung */
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    background: var(--primary-color);
+    color: #fff;
+    padding: .8rem 3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    border-radius: 5rem;
+}
+
+.btn:hover {
+    background: var(--secondary-color);
+}
+
+/* Hộp tìm kiếm */
+.search-box {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    z-index: 1;
+    box-shadow: var(--box-shadow);
+    width: 80%;
+    max-width: 900px;
+}
+
+.search-box form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.input-group {
+    flex: 1 1 20rem;
+}
+
+.input-group label {
+    font-size: 1.5rem;
+    color: #666;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.5rem;
+    background: #eee;
+    border-radius: .5rem;
+}
+
+.btn-search {
+    flex: 1 1 10rem;
+    background: var(--primary-color);
+    color: white;
+    padding: 1rem;
+    font-size: 1.6rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+/* --- Tour Section --- */
+.tours {
+    padding: 5rem 9%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 3.5rem;
+    margin-bottom: 3rem;
+    color: var(--secondary-color);
+}
+
+.heading span {
+    color: var(--primary-color);
+}
+
+.box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 2rem;
+}
+
+.box {
+    background: #fff;
+    border-radius: .5rem;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+.box:hover {
+    transform: scale(1.02);
+}
+
+.box .image {
+    height: 25rem;
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+}
+
+.box .image img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.box .image .price {
+    position: absolute;
+    bottom: 1rem; left: 1rem;
+    background: var(--primary-color);
+    color: #fff;
+    font-size: 1.5rem;
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+}
+
+.box .content {
+    padding: 2rem;
+}
+
+.box .content h3 {
+    font-size: 2rem;
+    color: var(--secondary-color);
+}
+
+.box .content h3 i {
+    color: var(--primary-color);
+}
+
+.box .content p {
+    font-size: 1.4rem;
+    color: #666;
+    padding: 1rem 0;
+}
+
+.box .content .stars i {
+    font-size: 1.5rem;
+    color: gold;
+}
+
+/* =========================================
+   CSS FOOTER HOÀN CHỈNH (ĐÃ FIX LỖI)
+   ========================================= */
+.footer {
+    background: #fdfdfd; /* Màu nền trắng xám nhẹ cho sang trọng */
+    padding: 4rem 9% 2rem; /* Tăng khoảng cách đệm trên dưới */
+    border-top: 1px solid rgba(0,0,0,0.05); /* Đường viền mờ ngăn cách với nội dung trên */
+}
+
+/* Bố cục lưới chia cột */
+.footer .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 3rem;
+}
+
+/* Định dạng từng cột (box) */
+.footer .box-container .box {
+    /* FIX QUAN TRỌNG: Thêm padding để chữ không dính viền */
+    padding: 2rem; 
+    
+    /* Ghi đè style của class .box chung (nếu có) để footer trông phẳng và đẹp hơn */
+    box-shadow: none; 
+    border: none;
+    background: transparent;
+    text-align: left; /* Canh trái toàn bộ nội dung */
+}
+
+/* Tiêu đề cột */
+.footer .box-container .box h3 {
+    font-size: 2.2rem;
+    color: #333; /* Màu đen xám */
+    padding-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+/* Đoạn văn bản giới thiệu */
+.footer .box-container .box p {
+    font-size: 1.5rem;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+/* Các đường link liên kết */
+.footer .box-container .box a {
+    display: block;
+    font-size: 1.5rem;
+    color: #666;
+    padding: 0.8rem 0;
+    transition: 0.3s;
+}
+
+.footer .box-container .box a i {
+    color: var(--primary-color); /* Màu xanh chủ đạo */
+    padding-right: 0.8rem;
+    transition: 0.3s;
+}
+
+/* Hiệu ứng khi di chuột vào link */
+.footer .box-container .box a:hover {
+    color: var(--primary-color);
+    transform: translateX(5px); /* Đẩy nhẹ sang phải */
+}
+
+.footer .box-container .box a:hover i {
+    padding-right: 2rem; /* Mũi tên trượt đi xa hơn chút */
+}
+
+/* Các icon mạng xã hội */
+.footer .box-container .box .share {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.footer .box-container .box .share a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 4.5rem;
+    width: 4.5rem;
+    line-height: 4.5rem;
+    border-radius: 50%; /* Hình tròn */
+    font-size: 1.8rem;
+    background: #eee;
+    color: #333;
+    margin: 0; /* Reset margin cũ */
+    padding: 0; /* Reset padding cũ */
+}
+
+.footer .box-container .box .share a:hover {
+    background: var(--primary-color);
+    color: #fff;
+    transform: translateY(-5px); /* Nổi lên khi hover */
+}
+
+/* Dòng bản quyền cuối cùng */
+.footer .credit {
+    text-align: center;
+    border-top: 1px solid #ddd;
+    margin-top: 3rem;
+    padding-top: 2.5rem;
+    font-size: 1.6rem;
+    color: #666;
+}
+
+.footer .credit span {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+/* --- Responsive (Mobile) --- */
+@media (max-width: 768px) {
+    #menu-btn {
+        display: inline-block;
+    }
+
+    header .navbar {
+        position: absolute;
+        top: 110%; right: -110%;
+        background: #fff;
+        width: 30rem;
+        box-shadow: var(--box-shadow);
+        border-radius: 1rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    header .navbar.active {
+        right: 2rem;
+        transition: .4s linear;
+    }
+
+    header .navbar a {
+        display: flex;
+        margin-left: auto; /* Đẩy menu sang hết bên phải */
+        margin-right: 2rem; /* Tạo khoảng cách với các icon */
+    }
+
+    .home .content h3 {
+        font-size: 3rem;
+    }
+    
+    header {
+        padding: 2rem;
+    }
+}
+/* =========================================
+   CSS CHO CÁC TRANG CON (THÊM VÀO CUỐI FILE)
+   ========================================= */
+
+/* --- 1. Style cho Trang Chi Tiết Tour --- */
+.tour-detail {
+    margin-top: 8rem; /* Tránh header che */
+    padding: 2rem 9%;
+}
+
+.heading-title {
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+.tour-detail .row {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+/* Cột trái */
+.tour-detail .col-image {
+    flex: 2; /* Chiếm 2 phần */
+}
+
+.tour-detail .main-img {
+    width: 100%;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+}
+
+.tour-info h3 {
+    font-size: 2.2rem;
+    color: #00b894;
+    margin-bottom: 1rem;
+}
+
+.tour-info p, .tour-info li {
+    font-size: 1.6rem;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.list-check li i {
+    color: #00b894;
+    margin-right: 1rem;
+}
+
+/* Cột phải (Booking Card) */
+.tour-detail .col-booking {
+    flex: 1; /* Chiếm 1 phần */
+    position: sticky;
+    top: 9rem; /* Trượt theo khi cuộn */
+}
+
+.booking-card {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+    border: 1px solid #eee;
+}
+
+.price-tag {
+    font-size: 2.5rem;
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+.price-tag span {
+    font-size: 1.4rem;
+    color: #666;
+    font-weight: normal;
+}
+
+.booking-card .input-box {
+    margin-bottom: 1.5rem;
+}
+
+.booking-card .input-box span {
+    display: block;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: #666;
+}
+
+.booking-card input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: .5rem;
+    font-size: 1.6rem;
+}
+
+.full-width {
+    width: 100%;
+    text-align: center;
+}
+
+/* --- 2. Style cho Trang Booking --- */
+.booking-section {
+    padding: 10rem 9% 2rem;
+    background: #f9f9f9;
+    min-height: 100vh;
+}
+
+.booking-container {
+    display: flex;
+    gap: 3rem;
+}
+
+.booking-form {
+    flex: 2;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: var(--box-shadow);
+}
+
+.booking-form h3 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+}
+
+.booking-form .flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.booking-form .flex .inputBox {
+    flex: 1 1 40%;
+}
+
+.booking-form .flex .inputBox input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: .5rem;
+    margin-top: .5rem;
+}
+
+.payment-methods label {
+    display: block;
+    font-size: 1.6rem;
+    margin: 1rem 0;
+    cursor: pointer;
+    color: #666;
+}
+
+.order-summary {
+    flex: 1;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: var(--box-shadow);
+    height: fit-content;
+}
+
+.order-summary .item {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1rem;
+}
+
+.order-summary .item img {
+    width: 8rem;
+    height: 8rem;
+    border-radius: .5rem;
+    object-fit: cover;
+}
+
+.order-summary .item h4 {
+    font-size: 1.6rem;
+    color: #333;
+}
+
+.order-summary .item p {
+    font-size: 1.3rem;
+    color: #666;
+}
+
+.order-summary .total h3 {
+    font-size: 2.5rem;
+    color: #e74c3c;
+    float: right;
+}
+
+/* --- 3. Style cho Trang Login --- */
+.login-body {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1600');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-container form {
+    background: #fff;
+    width: 35rem;
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+.login-container form h3 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.login-container form .box {
+    width: 100%;
+    margin: .7rem 0;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: .5rem;
+}
+
+.login-container form p {
+    font-size: 1.4rem;
+    padding-top: 1rem;
+    color: #666;
+}
+
+.login-container form p a {
+    color: #00b894;
+}
+/* --- Căn chỉnh hàng ngang cho Ghi nhớ & Quên mật khẩu --- */
+.login-container form .flex-options {
+    display: flex;
+    justify-content: space-between; /* Đẩy 2 phần tử ra 2 đầu trái - phải */
+    align-items: center;
+    width: 100%;
+    margin-bottom: 2rem; /* Khoảng cách với nút Đăng nhập */
+    margin-top: 1rem;
+}
+
+/* Phần checkbox bên trái */
+.login-container form .flex-options .remember {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #555;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.login-container form .flex-options .remember input {
+    width: 1.6rem; 
+    height: 1.6rem;
+    cursor: pointer;
+    accent-color: var(--primary-color);
+}
+
+/* Phần link Quên mật khẩu bên phải */
+.login-container form .flex-options .forgot-pass {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.login-container form .flex-options .forgot-pass:hover {
+    text-decoration: underline;
+    color: #00997b;
+}
+/* --- Responsive cho các trang con --- */
+@media (max-width: 768px) {
+    .tour-detail .row {
+        flex-direction: column;
+    }
+    
+    .booking-container {
+        flex-direction: column;
+    }
+}
+/* =========================================
+   CSS CHO TRANG DỊCH VỤ (SERVICES)
+   ========================================= */
+.services-section {
+    padding: 10rem 9% 5rem;
+    text-align: center;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.service-box {
+    background: #fff;
+    padding: 3rem 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,0.1);
+    border: 1px solid #eee;
+    transition: transform .3s;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    background: #f0fdfa; /* Màu xanh nhạt khi hover */
+}
+
+.service-box i {
+    font-size: 4rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.service-box h3 {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.service-box p {
+    font-size: 1.5rem;
+    color: #666;
+    line-height: 1.8;
+}
+
+/* =========================================
+   CSS CHO TRANG LIÊN HỆ (CONTACT)
+   ========================================= */
+.contact-section {
+    padding: 10rem 9% 5rem;
+    background: #f9f9f9;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    background: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,0.1);
+}
+
+/* Cột thông tin bên trái */
+.contact-info {
+    flex: 1 1 30rem;
+    padding: 3rem;
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.contact-info h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.contact-info p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.info-item i {
+    font-size: 2rem;
+    margin-right: 1.5rem;
+    background: rgba(255,255,255,0.2);
+    padding: 1rem;
+    border-radius: 50%;
+}
+
+/* Cột Form bên phải */
+.contact-form {
+    flex: 1 1 40rem;
+    padding: 3rem;
+}
+
+.contact-form h3 {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 2rem;
+}
+
+.contact-form .input-box {
+    margin-bottom: 1.5rem;
+}
+
+.contact-form .input-box input, 
+.contact-form .input-box textarea {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.6rem;
+    border: 1px solid #ddd;
+    border-radius: .5rem;
+    background: #f9f9f9;
+}
+
+.contact-form .input-box textarea {
+    height: 15rem;
+    resize: none;
+}
+/* =========================================
+   GIAO DIỆN BỘ LỌC HIỆN ĐẠI (UPDATE)
+   ========================================= */
+
+/* 1. Layout chung */
+.product-layout {
+    display: flex;
+    gap: 3rem; /* Tăng khoảng cách giữa cột lọc và danh sách tour */
+    align-items: flex-start;
+}
+
+/* 2. Sidebar Bộ lọc - Thiết kế dạng thẻ (Card) */
+.filter-sidebar {
+    flex: 0 0 30rem; /* Tăng độ rộng lên 300px cho thoáng */
+    background: #fff;
+    padding: 3rem;   /* Tăng khoảng cách lề bên trong */
+    border-radius: 1.5rem; /* Bo góc mềm mại hơn */
+    /* Tạo bóng mờ nhẹ nhàng, sang trọng */
+    box-shadow: 0 1rem 3rem rgba(0,0,0,0.05); 
+    border: 1px solid rgba(0,0,0,0.05);
+    position: sticky;
+    top: 10rem;
+    height: fit-content;
+}
+
+/* Tiêu đề "Lọc Tour" */
+.filter-sidebar h3 {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #f0f0f0; /* Đường gạch chân mờ ngăn cách */
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* Nhóm từng bộ lọc */
+.filter-group {
+    margin-bottom: 2.5rem;
+}
+
+.filter-group h4 {
+    font-size: 1.6rem;
+    color: #333;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    display: block;
+}
+
+/* Ô chọn (Select box) - Custom lại đẹp hơn */
+.filter-group select {
+    width: 100%;
+    padding: 1.2rem 1.5rem; /* Ô cao và thoáng hơn */
+    font-size: 1.5rem;
+    color: #555;
+    background-color: #f8f9fa; /* Màu nền xám nhẹ */
+    border: 1px solid #e9ecef;
+    border-radius: 0.8rem; /* Bo góc ô nhập liệu */
+    cursor: pointer;
+    outline: none;
+    transition: all 0.3s ease;
+    -webkit-appearance: none; /* (Tùy chọn) Xóa mũi tên mặc định xấu xí của trình duyệt */
+    -moz-appearance: none;
+    /* Thêm mũi tên tùy chỉnh bằng hình nền (nếu muốn) hoặc để mặc định */
+    background-image: url("data:image/svg+xml;charset=UTF8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23555'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1.5rem center;
+    background-size: 2rem;
+}
+
+/* Hiệu ứng khi bấm vào ô chọn */
+.filter-group select:focus {
+    background-color: #fff;
+    border-color: var(--primary-color);
+    /* Hiệu ứng phát sáng nhẹ màu xanh */
+    box-shadow: 0 0 0 4px rgba(0, 184, 148, 0.1); 
+}
+
+.filter-group select:hover {
+    background-color: #fff;
+    border-color: #ccc;
+}
+
+/* Nút "Áp dụng lọc" */
+.filter-sidebar .btn {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 1.4rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border-radius: 0.8rem;
+    box-shadow: 0 4px 15px rgba(0, 184, 148, 0.3); /* Bóng đổ cho nút */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.filter-sidebar .btn:hover {
+    transform: translateY(-3px); /* Nổi lên khi di chuột */
+    box-shadow: 0 6px 20px rgba(0, 184, 148, 0.4);
+    background-color: #019477; /* Màu đậm hơn khi hover */
+}
+
+/* 3. Lưới sản phẩm (Grid) - Điều chỉnh lại cho khớp */
+.tour-grid {
+    flex: 1; 
+    display: grid;
+    /* Tự động chia cột, mỗi cột tối thiểu 260px */
+    grid-template-columns: repeat(auto-fill, minmax(26rem, 1fr)); 
+    gap: 2.5rem;
+}
+
+/* Responsive: Trên mobile đẩy bộ lọc lên đầu và full màn hình */
+@media (max-width: 991px) {
+    .product-layout {
+        flex-direction: column;
+    }
+    .filter-sidebar {
+        width: 100%;
+        flex: none;
+        margin-bottom: 3rem;
+        position: static; /* Bỏ dính khi ở mobile */
+    }
+}
+/* Trang trí cho đoạn mô tả dài */
+.tour-info .tour-long-desc {
+    font-size: 1.5rem;       /* Cỡ chữ vừa phải */
+    color: #444;             /* Màu xám đậm cho dễ đọc */
+    line-height: 1.8;        /* Tăng khoảng cách dòng cho thoáng */
+    text-align: justify;     /* Căn đều 2 bên lề (Rất quan trọng với văn bản dài) */
+    
+    /* Tạo khung nền nhẹ để làm nổi bật */
+    background: #fdfdfd;     
+    border-left: 5px solid var(--primary-color); /* Đường viền màu xanh bên trái */
+    padding: 1.5rem;         /* Khoảng cách giữa chữ và khung */
+    margin-bottom: 2rem;     /* Cách xa phần lịch trình bên dưới */
+    border-radius: 0.5rem;   /* Bo tròn nhẹ góc */
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.05); /* Bóng đổ nhẹ */
+}
+/* --- Style cho Banner Quảng cáo --- */
+.banner {
+    /* Thay link ảnh nền đẹp tại đây */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* QUAN TRỌNG: Tạo hiệu ứng Parallax */
+    padding: 10rem 9%;
+    text-align: center;
+}
+
+.banner .content span {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+}
+
+.banner .content h3 {
+    font-size: 4.5rem;
+    color: #fff;
+    text-transform: uppercase;
+    margin-top: 1rem;
+    text-shadow: 0 .3rem .5rem rgba(0,0,0,0.3);
+}
+
+.banner .content p {
+    font-size: 1.7rem;
+    color: #eee;
+    padding: 1rem 0;
+    max-width: 60rem;
+    margin: 1rem auto; /* Căn giữa đoạn văn */
+    line-height: 1.8;
+}

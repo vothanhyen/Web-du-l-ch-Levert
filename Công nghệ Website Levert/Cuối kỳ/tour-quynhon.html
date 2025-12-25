@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Quy Nhơn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar"><a href="index.html">Trang chủ</a><a href="all-tours.html">Tour nổi bật</a><a
+                href="services.html">Dịch vụ</a><a href="contact.html">Liên hệ</a><a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons"><i class="fas fa-search" id="search-btn"></i><i class="fas fa-bars" id="menu-btn"></i></div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Quy Nhơn - Phú Yên: Xứ Nẫu thân thương</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/tour-quynhon.jpg" alt="Quy Nhon" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Về xứ Nẫu Quy Nhơn để khám phá vẻ đẹp hoang sơ và kỳ vĩ của thiên nhiên miền Trung. Bạn sẽ
+                        choáng ngợp trước Eo Gió – nơi ngắm bình minh đẹp nhất Việt Nam với con đường đi bộ ven biển
+                        ngoạn mục, hay đắm mình trong làn nước trong vắt nhìn thấu đáy tại "Maldives thu nhỏ" Kỳ Co. Ghé
+                        thăm Ghềnh Ráng Tiên Sa viếng mộ thi sĩ Hàn Mặc Tử và thưởng thức đặc sản bánh xèo tôm nhảy, bún
+                        chả cá trứ danh. Một điểm đến lý tưởng cho những ai yêu thích sự yên bình và vẻ đẹp nguyên bản.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Đón sân bay Phù Cát - Tháp Đôi - Biển Quy Nhơn.</p>
+                    <p><b>Ngày 2:</b> Kỳ Co - Eo Gió - Lặn ngắm san hô Bãi Dứa - Đồi cát Phương Mai.</p>
+                    <p><b>Ngày 3:</b> Ghềnh Đá Đĩa - Nhà thờ Mằng Lăng - Bãi Xép (Hoa vàng cỏ xanh).</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Cano cao tốc đi đảo Kỳ Co</li>
+                        <li><i class="fas fa-check"></i> Ăn trưa hải sản 9 món</li>
+                        <li><i class="fas fa-check"></i> Khách sạn 3 sao gần biển</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">3.500.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Quy Nhơn - Phú Yên">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/tour-quynhon.jpg">
+                        <input type="hidden" name="price" value="3500000">
+
+                        <div class="input-box"><span>Ngày khởi hành</span><input type="date" name="date" required></div>
+                        <div class="input-box"><span>Số lượng khách</span><input type="number" name="guests" min="1"
+                                value="1"></div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

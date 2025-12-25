@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEVART - Trang chủ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+
+        <nav class="navbar">
+            <a href="index.html" style="color: var(--primary-color);">Trang chủ</a>
+            <a href="all-tours.html">Tour nổi bật</a>
+            <a href="services.html">Dịch vụ</a>
+            <a href="contact.html">Liên hệ</a>
+            <a href="login.html">Đăng nhập</a>
+        </nav>
+
+    </header>
+
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Khám phá vẻ đẹp tiềm ẩn</h3>
+            <p>Hãy để chúng tôi đưa bạn đến những vùng đất tuyệt vời nhất của Việt Nam.</p>
+            <a href="#tours" class="btn">Tour Hot</a>
+        </div>
+
+        <div class="search-box">
+            <form action="" onsubmit="searchFromHome(event)">
+                <div class="input-group">
+                    <label>Điểm đến</label>
+                    <input type="text" id="home-dest" placeholder="Bạn muốn đi đâu?" list="destinations">
+
+                    <datalist id="destinations">
+                        <option value="Hạ Long">
+                        <option value="Đà Nẵng">
+                        <option value="Hội An">
+                        <option value="Đà Lạt">
+                        <option value="Sapa">
+                        <option value="Phú Quốc">
+                        <option value="Huế">
+                        <option value="Ninh Bình">
+                    </datalist>
+                </div>
+
+                <div class="input-group">
+                    <label>Ngày đi</label>
+                    <input type="date" id="home-date">
+                </div>
+
+                <div class="input-group">
+                    <label>Số người</label>
+                    <input type="number" id="home-people" placeholder="Bao nhiêu người?" min="1">
+                </div>
+
+                <button type="submit" class="btn-search">Tìm kiếm</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="tours" id="tours">
+        <h1 class="heading"> Điểm đến <span>Hấp dẫn</span> </h1>
+
+        <div class="box-container">
+            <div class="box">
+                <div class="image">
+                    <img src="../Cuối kỳ/Image/Hạ long 1.webp" alt="Ha Long Bay">
+                    <div class="price">2.500.000đ</div>
+                </div>
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> Vịnh Hạ Long</h3>
+                    <p>Trải nghiệm du thuyền 5 sao ngắm nhìn kỳ quan thiên nhiên thế giới.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                            class="fas fa-star"></i> <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="tour-detail.html" class="btn">Xem chi tiết</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="image">
+                    <img src="../Cuối kỳ/Image/Đà nẵng.jfif" alt="Da Nang">
+                    <div class="price">3.200.000đ</div>
+                </div>
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> Đà Nẵng - Hội An</h3>
+                    <p>Khám phá thành phố đáng sống và phố cổ lung linh về đêm.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                            class="fas fa-star"></i> <i class="fas fa-star"></i>
+                    </div>
+                    <a href="tour-detaildn.html" class="btn">Xem chi tiết</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="image">
+                    <img src="../Cuối kỳ/Image/đà lạt.jfif" alt="Da Lat">
+                    <div class="price">1.800.000đ</div>
+                </div>
+                <div class="content">
+                    <h3><i class="fas fa-map-marker-alt"></i> Đà Lạt Mộng Mơ</h3>
+                    <p>Tận hưởng không khí se lạnh và ngàn hoa khoe sắc.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                            class="fas fa-star"></i> <i class="far fa-star"></i>
+                    </div>
+                    <a href="tour-detaildl.html" class="btn">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+        <section class="tours" id="tours">
+            <div class="box-container">
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="all-tours.html" class="btn">Xem tất cả tour <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+    </section>
+    </section>
+
+    <section class="banner">
+        <div class="content">
+            <span>ưu đãi mùa hè</span>
+            <h3>giảm giá tới 50%</h3>
+            <p>Đừng bỏ lỡ cơ hội khám phá vẻ đẹp Việt Nam với chi phí tiết kiệm nhất. Áp dụng cho nhóm đăng ký từ 5
+                người trở lên!</p>
+            <a href="all-tours.html" class="btn">Đặt tour ngay</a>
+        </div>
+    </section>
+    <section class="footer">
+        <section class="footer">
+
+            <div class="box-container">
+
+                <div class="box">
+                    <h3>LEVART TRAVEL</h3>
+                    <p>Chúng tôi cam kết mang đến những trải nghiệm du lịch tuyệt vời nhất, khám phá vẻ đẹp tiềm ẩn của
+                        Việt Nam và thế giới.</p>
+                    <div class="share">
+                        <a href="#" class="fab fa-facebook-f"></a>
+                        <a href="#" class="fab fa-twitter"></a>
+                        <a href="#" class="fab fa-instagram"></a>
+                        <a href="#" class="fab fa-linkedin"></a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <h3>LIÊN KẾT NHANH</h3>
+                    <a href="index.html"> <i class="fas fa-arrow-right"></i> Trang chủ </a>
+                    <a href="all-tours.html"> <i class="fas fa-arrow-right"></i> Tour nổi bật </a>
+                    <a href="services.html"> <i class="fas fa-arrow-right"></i> Dịch vụ </a>
+                    <a href="contact.html"> <i class="fas fa-arrow-right"></i> Liên hệ </a>
+                    <a href="booking.html"> <i class="fas fa-arrow-right"></i> Đặt tour </a>
+                </div>
+
+                <div class="box">
+                    <h3>THÔNG TIN LIÊN HỆ</h3>
+                    <a href="#"> <i class="fas fa-phone"></i> +84 905 123 456 </a>
+                    <a href="#"> <i class="fas fa-phone"></i> +84 236 333 444 </a>
+                    <a href="#"> <i class="fas fa-envelope"></i> support@levart.com </a>
+                    <a href="#"> <i class="fas fa-map-marker-alt"></i> 123 Đường Nguyễn Văn Linh, Đà Nẵng, Việt Nam </a>
+                </div>
+
+            </div>
+
+            <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+
+        </section>
+
+        <script src="script.js"></script>
+</body>
+
+</html>

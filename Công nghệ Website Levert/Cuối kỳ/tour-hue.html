@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Cố Đô Huế</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="all-tours.html">Tour nổi bật</a>
+            <a href="services.html">Dịch vụ</a>
+            <a href="contact.html">Liên hệ</a>
+            <a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-bars" id="menu-btn"></i>
+        </div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Huế - Vẻ đẹp trầm mặc Cố Đô</h1>
+
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/tour-hue.jpg" alt="Hue" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Đến với Cố đô Huế là đến với những giá trị lịch sử vàng son một thuở. Tour du lịch đưa bạn tham
+                        quan Đại Nội kinh thành uy nghiêm, lăng tẩm các vị vua triều Nguyễn với kiến trúc trầm mặc và
+                        chùa Thiên Mụ linh thiêng soi bóng bên dòng sông Hương. Không chỉ vậy, du khách còn được thưởng
+                        thức Nhã nhạc cung đình Huế, thả đèn hoa đăng và nếm thử nền ẩm thực cung đình tinh tế. Một
+                        chuyến đi đầy hoài niệm, sâu lắng và đậm chất thơ ca của vùng đất Thần Kinh.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Tham quan Đại Nội Huế - Chùa Thiên Mụ - Nghe Ca Huế trên sông Hương.</p>
+                    <p><b>Ngày 2:</b> Lăng Tự Đức - Lăng Khải Định - Làng nón Tây Hồ - Chợ Đông Ba.</p>
+                    <p><b>Ngày 3:</b> Thưởng thức ẩm thực Cung đình - Mua đặc sản Mè xửng - Tiễn sân bay.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe đưa đón tham quan đời mới</li>
+                        <li><i class="fas fa-check"></i> Khách sạn 4 sao trung tâm thành phố</li>
+                        <li><i class="fas fa-check"></i> Vé nghe ca Huế trên sông Hương</li>
+                        <li><i class="fas fa-check"></i> Các bữa ăn theo chương trình</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">1.900.000đ <span>/ người</span></div>
+
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Cố Đô Huế">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/tour-hue.jpg">
+                        <input type="hidden" name="price" value="1900000">
+
+                        <div class="input-box">
+                            <span>Ngày khởi hành</span>
+                            <input type="date" name="date" required>
+                        </div>
+                        <div class="input-box">
+                            <span>Số lượng khách</span>
+                            <input type="number" name="guests" min="1" value="1">
+                        </div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer" style="background: #333; text-align: center; padding: 2rem; margin-top: auto;">
+        <div class="credit" style="font-size: 2rem; color: #fff;">
+            Created by <span>Levart Team</span> | All rights reserved!
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        // Chặn ngày quá khứ
+        const dateInputs = document.querySelectorAll('input[type="date"]');
+        dateInputs.forEach(input => {
+            const today = new Date().toISOString().split('T')[0];
+            input.setAttribute('min', today);
+        });
+    </script>
+</body>
+
+</html>

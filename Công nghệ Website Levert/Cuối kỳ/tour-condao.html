@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Côn Đảo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar"><a href="index.html">Trang chủ</a><a href="all-tours.html">Tour nổi bật</a><a
+                href="services.html">Dịch vụ</a><a href="contact.html">Liên hệ</a><a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons"><i class="fas fa-search" id="search-btn"></i><i class="fas fa-bars" id="menu-btn"></i></div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Côn Đảo - Về nguồn tâm linh</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/condao.jpeg" alt="Con Dao" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Côn Đảo – vùng đất thiêng liêng và bí ẩn, là nơi kết hợp độc đáo giữa du lịch tâm linh và nghỉ
+                        dưỡng sinh thái. Hành trình đưa bạn viếng thăm Nghĩa trang Hàng Dương và mộ Cô Sáu linh thiêng,
+                        tìm hiểu lịch sử hào hùng của dân tộc. Bên cạnh đó, Côn Đảo còn sở hữu những bãi biển hoang sơ
+                        đẹp mê hồn như Bãi Đầm Trầu, Hòn Bảy Cạnh – nơi bạn có thể xem rùa biển đẻ trứng. Một điểm đến
+                        mang lại sự bình an sâu sắc trong tâm hồn và những trải nghiệm thiên nhiên thuần khiết.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Bay Cỏ Ống - Trại tù Phú Hải - Chuồng cọp.</p>
+                    <p><b>Ngày 2:</b> Viếng Mộ Cô Sáu (đêm) - Tắm biển bãi Đầm Trầu.</p>
+                    <p><b>Ngày 3:</b> Chùa Núi Một - Mua hạt bàng - Tiễn sân bay.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Vé máy bay khứ hồi (Bamboo/VASCO)</li>
+                        <li><i class="fas fa-check"></i> Resort 3-4 sao sát biển</li>
+                        <li><i class="fas fa-check"></i> Xe đưa đón & Đồ lễ viếng</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">5.800.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Tâm Linh Côn Đảo">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/condao.jpeg">
+                        <input type="hidden" name="price" value="5800000">
+
+                        <div class="input-box"><span>Ngày khởi hành</span><input type="date" name="date" required></div>
+                        <div class="input-box"><span>Số lượng khách</span><input type="number" name="guests" min="1"
+                                value="1"></div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

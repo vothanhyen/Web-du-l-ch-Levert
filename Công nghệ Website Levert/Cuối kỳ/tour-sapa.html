@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Sapa Fansipan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="all-tours.html">Tour nổi bật</a>
+            <a href="services.html">Dịch vụ</a>
+            <a href="contact.html">Liên hệ</a>
+            <a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-bars" id="menu-btn"></i>
+        </div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Sapa - Chinh phục đỉnh Fansipan</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/sapaa.jpg" alt="Sapa" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Sapa nơi gặp gỡ đất trời, đưa du khách lạc vào khung cảnh thần tiên của thị trấn mờ sương. Bạn
+                        sẽ được chinh phục đỉnh Fansipan – Nóc nhà Đông Dương hùng vĩ, chiêm ngưỡng những thửa ruộng bậc
+                        thang vàng óng tầng tầng lớp lớp và khám phá bản Cát Cát mộc mạc của người H'Mông. Trong tiết
+                        trời se lạnh đặc trưng, thưởng thức đồ nướng nóng hổi và dạo bước quanh Nhà thờ đá cổ kính sẽ
+                        mang lại những cảm xúc bình yên khó tả, tách biệt hoàn toàn với phố thị ồn ào.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Hà Nội - Sapa - Bản Cát Cát (Check-in Moana).</p>
+                    <p><b>Ngày 2:</b> Chinh phục đỉnh Fansipan bằng cáp treo - Thác Bạc.</p>
+                    <p><b>Ngày 3:</b> Cổng trời Ô Quy Hồ - Mua sắm chợ Sapa - Về Hà Nội.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe giường nằm cao cấp khứ hồi</li>
+                        <li><i class="fas fa-check"></i> Vé cáp treo Fansipan Legend</li>
+                        <li><i class="fas fa-check"></i> Khách sạn 3 sao view núi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">3.500.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Sapa - Fansipan">
+
+                        <input type="hidden" name="price" value="3500000">
+
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/sapaa.jpg">
+
+                        <div class="input-box">
+                            <span>Ngày khởi hành</span>
+                            <input type="date" name="date" required>
+                        </div>
+                        <div class="input-box">
+                            <span>Số lượng khách</span>
+                            <input type="number" name="guests" min="1" value="1">
+                        </div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer" style="background: #333; text-align: center; padding: 2rem; margin-top: auto;">
+        <div class="credit" style="font-size: 2rem; color: #fff;"> Created by <span>ViVu Team</span> | All rights
+            reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

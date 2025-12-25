@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Vịnh Hạ Long</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="all-tours.html">Tour nổi bật</a>
+            <a href="index.html#services">Dịch vụ</a>
+            <a href="index.html#contact">Liên hệ</a>
+        </nav>
+
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Khám phá Vịnh Hạ Long - Kỳ quan thế giới</h1>
+
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/tour-halong.webp" alt="Ha Long Bay" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Khám phá Vịnh Hạ Long – Kỳ quan thế giới là hành trình đưa du khách đến với một trong những di
+                        sản thiên nhiên nổi tiếng nhất của Việt Nam và thế giới. Với hàng nghìn hòn đảo đá vôi kỳ vĩ nhô
+                        lên giữa làn nước xanh ngọc, Vịnh Hạ Long mang vẻ đẹp vừa hùng vĩ vừa thơ mộng. Tham gia chuyến
+                        du lịch này, du khách sẽ có cơ hội tham quan các hang động nổi tiếng, trải nghiệm du thuyền trên
+                        vịnh, thưởng ngoạn cảnh sắc thiên nhiên tuyệt đẹp và tận hưởng không gian thư giãn giữa biển
+                        trời bao la, hứa hẹn mang đến những kỷ niệm khó quên.
+                    </p>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Đón khách tại Hà Nội - Di chuyển tới Hạ Long - Nhận phòng du thuyền.</p>
+                    <p><b>Ngày 2:</b> Tham quan Hang Sửng Sốt - Chèo Kayak - Tiệc nướng BBQ trên bãi biển.</p>
+                    <p><b>Ngày 3:</b> Đón bình minh trên vịnh - Ăn sáng - Trả phòng và về lại Hà Nội.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe đưa đón 2 chiều Limousine</li>
+                        <li><i class="fas fa-check"></i> 2 đêm trên du thuyền 5 sao</li>
+                        <li><i class="fas fa-check"></i> Các bữa ăn theo chương trình</li>
+                        <li><i class="fas fa-check"></i> Vé tham quan thắng cảnh</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">2.500.000đ <span>/ người</span></div>
+
+                    <form action="booking.html" method="GET">
+
+                        <input type="hidden" name="tourName" value="Vịnh Hạ Long">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/tour-halong.webp">
+                        <input type="hidden" name="price" value="2500000">
+
+                        <div class="input-box">
+                            <span>Ngày khởi hành</span>
+                            <input type="date" name="date" required>
+                        </div>
+                        <div class="input-box">
+                            <span>Số lượng khách</span>
+                            <input type="number" name="guests" min="1" value="1">
+                        </div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer" style="background: #333; text-align: center; padding: 2rem; margin-top: auto;">
+        <div class="credit" style="font-size: 2rem; color: #fff;">
+            Created by <span>Levart Team</span> | All rights reserved!
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt Tour - Levart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+    </header>
+
+    <section class="booking-section">
+        <h1 class="heading">Xác nhận đặt tour</h1>
+
+        <div class="booking-container">
+            <form class="booking-form" onsubmit="finishBooking(event)">
+                <h3>Thông tin liên hệ</h3>
+                <div class="flex">
+                    <div class="inputBox">
+                        <span>Họ và tên :</span>
+                        <input type="text" placeholder="Nguyễn Văn A" required>
+                    </div>
+                    <div class="inputBox">
+                        <span>Email :</span>
+                        <input type="email" placeholder="example@email.com" required>
+                    </div>
+                    <div class="inputBox">
+                        <span>Số điện thoại :</span>
+                        <input type="number" placeholder="0901234567" required>
+                    </div>
+                    <div class="inputBox">
+                        <span>Địa chỉ :</span>
+                        <input type="text" placeholder="Hà Nội, Việt Nam" required>
+                    </div>
+                </div>
+                <h3>Phương thức thanh toán</h3>
+                <div class="payment-methods">
+                    <label><input type="radio" name="pay" checked> Chuyển khoản ngân hàng</label>
+                    <label><input type="radio" name="pay"> Thẻ tín dụng (Visa/Master)</label>
+                    <label><input type="radio" name="pay"> Tiền mặt tại văn phòng</label>
+                </div>
+                <button type="submit" class="btn">Hoàn tất đặt vé</button>
+            </form>
+
+            <div class="order-summary">
+                <h3>Gói tour của bạn</h3>
+                <div class="item">
+                    <img id="summary-img" src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif"
+                        alt="Ảnh tour" style="object-fit: cover; border-radius: 0.5rem; height: 100px; width: 140px;">
+                    <div>
+                        <h4 id="summary-name">Đang tải thông tin...</h4>
+                        <p>Khởi hành: <span id="summary-date">...</span></p>
+                        <p>Số khách: <span id="summary-guests">...</span></p>
+                    </div>
+                </div>
+                <div class="total">
+                    <p>Tổng cộng:</p>
+                    <h3 id="summary-total">0đ</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer" style="padding: 2rem 5%;">
+        <div class="credit" style="text-align: center;"> Created by <span>Levart Team</span> | All rights reserved!
+        </div>
+    </section>
+
+    <script>
+        window.onload = function () {
+            // 1. Lấy thông tin từ thanh địa chỉ (URL)
+            const params = new URLSearchParams(window.location.search);
+
+            const tourName = params.get('tourName');
+            const image = params.get('image'); // Lấy link ảnh
+            const price = parseInt(params.get('price'));
+            const date = params.get('date');
+            const guests = parseInt(params.get('guests'));
+
+            // 2. Điền thông tin vào trang web
+            if (tourName) {
+                // Điền tên tour
+                document.getElementById('summary-name').innerText = tourName;
+
+                // Điền ảnh (QUAN TRỌNG)
+                if (image) {
+                    document.getElementById('summary-img').src = image;
+                }
+
+                // Điền ngày khởi hành (Format lại cho đẹp dd/mm/yyyy)
+                if (date) {
+                    const [year, month, day] = date.split('-');
+                    document.getElementById('summary-date').innerText = `${day}/${month}/${year}`;
+                }
+
+                // Điền số khách
+                document.getElementById('summary-guests').innerText = guests;
+
+                // 3. Tính tổng tiền
+                if (price && guests) {
+                    const total = price * guests;
+                    document.getElementById('summary-total').innerText = total.toLocaleString('vi-VN') + 'đ';
+                }
+            }
+        }
+
+        function finishBooking(e) {
+            e.preventDefault(); // Ngăn form reload
+            const tourName = document.getElementById('summary-name').innerText;
+            alert(`Đặt tour "${tourName}" thành công! Cảm ơn bạn đã tin tưởng Levart.`);
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+
+</html>

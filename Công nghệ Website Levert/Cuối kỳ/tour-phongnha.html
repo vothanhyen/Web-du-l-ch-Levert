@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Phong Nha</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar"><a href="index.html">Trang chủ</a><a href="all-tours.html">Tour nổi bật</a><a
+                href="services.html">Dịch vụ</a><a href="contact.html">Liên hệ</a><a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons"><i class="fas fa-search" id="search-btn"></i><i class="fas fa-bars" id="menu-btn"></i></div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Quảng Bình - Vương quốc hang động</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/tour-phongnha.jfif" alt="Phong Nha" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Hành trình khám phá "Vương quốc hang động" Quảng Bình là trải nghiệm có một không hai dành cho
+                        những tâm hồn yêu thiên nhiên. Ngồi thuyền ngược dòng sông Son thơ mộng, bạn sẽ tiến vào Động
+                        Phong Nha huyền bí với hệ thống thạch nhũ lung linh kỳ ảo được kiến tạo qua hàng triệu năm. Tiếp
+                        tục chinh phục Động Thiên Đường – "hoàng cung trong lòng đất" với quy mô tráng lệ. Chuyến đi
+                        không chỉ là du ngoạn cảnh sắc mà còn là sự thán phục trước bàn tay sắp đặt diệu kỳ của tạo hóa.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Đồng Hới - Vũng Chùa - Đá Nhảy - Đồi Cát Quang Phú.</p>
+                    <p><b>Ngày 2:</b> Động Thiên Đường - Suối Moọc/Hang Tối (Zipline).</p>
+                    <p><b>Ngày 3:</b> Động Phong Nha - Mua sắm đặc sản - Tiễn sân bay.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe du lịch đời mới</li>
+                        <li><i class="fas fa-check"></i> Vé tham quan + Thuyền rồng</li>
+                        <li><i class="fas fa-check"></i> Khách sạn 3-4 sao</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">2.800.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Phong Nha - Kẻ Bàng">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/tour-phongnha.jfif">
+                        <input type="hidden" name="price" value="2800000">
+
+                        <div class="input-box"><span>Ngày khởi hành</span><input type="date" name="date" required></div>
+                        <div class="input-box"><span>Số lượng khách</span><input type="number" name="guests" min="1"
+                                value="1"></div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

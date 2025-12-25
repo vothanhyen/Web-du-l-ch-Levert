@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Ninh Bình</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar"><a href="index.html">Trang chủ</a><a href="all-tours.html">Tour nổi bật</a><a
+                href="services.html">Dịch vụ</a><a href="contact.html">Liên hệ</a><a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons"><i class="fas fa-search" id="search-btn"></i><i class="fas fa-bars" id="menu-btn"></i></div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Ninh Bình - Tràng An: Non nước hữu tình</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/tour-ninhbinh.jpg" alt="Ninh Binh" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Tràng An – Bái Đính là hành trình tìm về cội nguồn văn hóa và tâm linh giữa thiên nhiên sơn thủy
+                        hữu tình. Du khách sẽ được ngồi thuyền nan xuôi dòng Sào Khê, len lỏi qua những hang động kỳ bí
+                        và ngắm nhìn hệ thống núi đá vôi trập trùng được ví như "Hạ Long trên cạn". Kết hợp tham quan
+                        Chùa Bái Đính – ngôi chùa sở hữu nhiều kỷ lục nhất Việt Nam, chuyến đi mang đến sự thanh tịnh
+                        cho tâm hồn và những trải nghiệm văn hóa lịch sử sâu sắc tại vùng đất cố đô Hoa Lư ngàn năm văn
+                        hiến.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Hà Nội - Cố đô Hoa Lư - Đi thuyền Tam Cốc - Đạp xe ngắm lúa.</p>
+                    <p><b>Ngày 2:</b> Chùa Bái Đính - KDL Tràng An - Hang Múa - Về Hà Nội.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe đưa đón khứ hồi</li>
+                        <li><i class="fas fa-check"></i> Vé thắng cảnh + Đò</li>
+                        <li><i class="fas fa-check"></i> Ăn trưa Buffet dê núi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">1.500.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Tràng An - Ninh Bình">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/tour-ninhbinh.jpg">
+                        <input type="hidden" name="price" value="1500000">
+
+                        <div class="input-box"><span>Ngày khởi hành</span><input type="date" name="date" required></div>
+                        <div class="input-box"><span>Số lượng khách</span><input type="number" name="guests" min="1"
+                                value="1"></div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

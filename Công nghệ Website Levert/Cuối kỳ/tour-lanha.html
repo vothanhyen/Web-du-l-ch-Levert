@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Lan Hạ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar"><a href="index.html">Trang chủ</a><a href="all-tours.html">Tour nổi bật</a><a
+                href="services.html">Dịch vụ</a><a href="contact.html">Liên hệ</a><a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons"><i class="fas fa-search" id="search-btn"></i><i class="fas fa-bars" id="menu-btn"></i></div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Du thuyền 6 sao Vịnh Lan Hạ</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/duthuyen.jpg" alt="Lan Ha" class="main-img">
+                <div class="tour-info">
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Check-in Tuần Châu - Lên du thuyền - Chèo Kayak Trà Báu - Sunset Party.</p>
+                    <p><b>Ngày 2:</b> Tai Chi sáng sớm - Hang Sáng Tối - Lớp học nấu ăn - Về bến.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Phòng Suite ban công riêng</li>
+                        <li><i class="fas fa-check"></i> 4 bữa ăn cao cấp (Tôm hùm)</li>
+                        <li><i class="fas fa-check"></i> Bể bơi, Gym, Spa</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">4.500.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Du thuyền Lan Hạ">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/duthuyen.jpg">
+                        <input type="hidden" name="price" value="4500000">
+
+                        <div class="input-box"><span>Ngày khởi hành</span><input type="date" name="date" required></div>
+                        <div class="input-box"><span>Số lượng khách</span><input type="number" name="guests" min="1"
+                                value="1"></div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Hà Giang</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="all-tours.html">Tour nổi bật</a>
+            <a href="services.html">Dịch vụ</a>
+            <a href="contact.html">Liên hệ</a>
+            <a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-bars" id="menu-btn"></i>
+        </div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Hà Giang - Nơi đá nở hoa</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/hagianggg.png" alt="Ha Giang" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Hà Giang – Miền đá nở hoa, là điểm đến mơ ước của mọi tín đồ xê dịch. Tour du lịch này sẽ đưa
+                        bạn chinh phục Đèo Mã Pí Lèng – một trong "Tứ đại đỉnh đèo" hiểm trở và hùng vĩ nhất Việt Nam,
+                        du thuyền trên dòng sông Nho Quế xanh màu ngọc bích và ghé thăm Cột cờ Lũng Cú thiêng liêng nơi
+                        địa đầu Tổ quốc. Không chỉ chiêm ngưỡng thiên nhiên tráng lệ, bạn còn được hòa mình vào không
+                        gian văn hóa đặc sắc của đồng bào H'Mông và cảm nhận sức sống mãnh liệt của loài hoa Tam Giác
+                        Mạch giữa cao nguyên đá.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Hà Nội - Cột mốc số 0 - Cổng trời Quản Bạ - Yên Minh.</p>
+                    <p><b>Ngày 2:</b> Dốc Thẩm Mã - Nhà của Pao - Cột cờ Lũng Cú - Phố cổ Đồng Văn.</p>
+                    <p><b>Ngày 3:</b> Đèo Mã Pí Lèng - Du thuyền sông Nho Quế - Về Hà Nội.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe Limousine giường nằm cao cấp</li>
+                        <li><i class="fas fa-check"></i> Nghỉ đêm tại Homestay văn hóa</li>
+                        <li><i class="fas fa-check"></i> Vé tham quan + Thuyền Nho Quế</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">2.800.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Hà Giang - Mã Pí Lèng">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/hagianggg.png">
+                        <input type="hidden" name="price" value="2800000">
+
+                        <div class="input-box"><span>Ngày khởi hành</span><input type="date" name="date" required></div>
+                        <div class="input-box"><span>Số lượng khách</span><input type="number" name="guests" min="1"
+                                value="1"></div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

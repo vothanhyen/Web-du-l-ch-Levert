@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Tam Đảo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar"><a href="index.html">Trang chủ</a><a href="all-tours.html">Tour nổi bật</a><a
+                href="services.html">Dịch vụ</a><a href="contact.html">Liên hệ</a><a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons"><i class="fas fa-search" id="search-btn"></i><i class="fas fa-bars" id="menu-btn"></i></div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Tam Đảo - Thị trấn trong sương</h1>
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/tour-tamdaor.jfif" alt="Tam Dao" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Được ví như "Đà Lạt của miền Bắc", Tam Đảo là điểm trốn nóng lý tưởng ngay gần Hà Nội. Tour du
+                        lịch ngắn ngày này đưa bạn đến với thị trấn mờ sương, nơi bạn có thể săn mây tại Cổng Trời,
+                        check-in Nhà thờ đá cổ kính hay thác Bạc hùng vĩ. Tận hưởng không khí trong lành, mát mẻ quanh
+                        năm và thưởng thức đặc sản ngọn su su xanh mướt. Đây là lựa chọn hoàn hảo cho những ai muốn "đi
+                        trốn" khỏi khói bụi thành phố để tìm lại sự cân bằng và thư thái.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Hà Nội - Quảng trường trung tâm - Nhà thờ đá - Tiệc nướng BBQ.</p>
+                    <p><b>Ngày 2:</b> Tháp truyền hình - Đền Bà Chúa Thượng Ngàn - Thác Bạc - Về Hà Nội.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe Limousine khứ hồi</li>
+                        <li><i class="fas fa-check"></i> Khách sạn view núi</li>
+                        <li><i class="fas fa-check"></i> 1 Bữa tối BBQ</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">1.200.000đ <span>/ người</span></div>
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Tam Đảo - Vĩnh Phúc">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/tour-tamdaor.jfif">
+                        <input type="hidden" name="price" value="1200000">
+
+                        <div class="input-box"><span>Ngày khởi hành</span><input type="date" name="date" required></div>
+                        <div class="input-box"><span>Số lượng khách</span><input type="number" name="guests" min="1"
+                                value="1"></div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="credit"> Created by <span>Levart Team</span> | All rights reserved! </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>

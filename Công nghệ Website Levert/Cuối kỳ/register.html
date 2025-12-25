@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký - LEVART</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="login-body">
+
+    <div class="login-container">
+        <form action="login.html" onsubmit="return validateRegister()">
+            <h3>Đăng ký tài khoản</h3>
+
+            <input type="text" placeholder="Họ và tên" class="box" required>
+
+            <input type="email" placeholder="Email của bạn" class="box" required>
+
+            <input type="password" id="pass" placeholder="Mật khẩu" class="box" required>
+
+            <input type="password" id="re-pass" placeholder="Nhập lại mật khẩu" class="box" required>
+
+            <input type="submit" value="Đăng ký ngay" class="btn full-width">
+
+            <p>Đã có tài khoản? <a href="login.html">Đăng nhập ngay</a></p>
+
+            <p class="home-link"><a href="index.html">Quay về trang chủ</a></p>
+        </form>
+    </div>
+
+    <script>
+        function validateRegister() {
+            var pass = document.getElementById("pass").value;
+            var rePass = document.getElementById("re-pass").value;
+
+            if (pass !== rePass) {
+                alert("Mật khẩu nhập lại không khớp!");
+                return false; // Chặn gửi form
+            }
+
+            alert("Đăng ký thành công! Vui lòng đăng nhập.");
+            return true; // Cho phép chuyển sang trang login
+        }
+    </script>
+
+</body>
+
+</html>

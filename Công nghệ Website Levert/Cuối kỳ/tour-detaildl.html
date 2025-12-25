@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Đà Lạt Mộng Mơ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="all-tours.html">Tour nổi bật</a>
+            <a href="index.html#services">Dịch vụ</a>
+            <a href="index.html#contact">Liên hệ</a>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-bars" id="menu-btn"></i>
+        </div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Đà Lạt - Thành Phố Ngàn Hoa & Săn Mây</h1>
+
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/dalat.webp" alt="Da Lat" class="main-img">
+
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Đà Lạt – Thành phố ngàn hoa, nơi mang đến cho du khách cảm giác bình yên và lãng mạn như lạc vào
+                        trời Âu. Tour du lịch này sẽ dẫn lối bạn qua những rừng thông reo vi vu, check-in tại Quảng
+                        trường Lâm Viên, Ga Đà Lạt cổ kính hay chinh phục đỉnh Langbiang huyền thoại. Tận hưởng không
+                        khí se lạnh đặc trưng, thưởng thức ly sữa đậu nành nóng hổi giữa chợ đêm sầm uất và lưu lại
+                        những khoảnh khắc tuyệt đẹp bên những vườn hoa cẩm tú cầu rực rỡ. Đây chắc chắn là liều thuốc
+                        tinh thần tuyệt vời để xua tan mọi mệt mỏi của cuộc sống thường nhật.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Check-in Quảng trường Lâm Viên - Vườn hoa Cẩm Tú Cầu - Tiệc nướng BBQ giữa rừng
+                        thông.</p>
+                    <p><b>Ngày 2:</b> Săn mây Đồi Chè Cầu Đất (4:00 AM) - Tham quan Nông trại Cún Puppy Farm - Chợ Đêm
+                        Đà Lạt.</p>
+                    <p><b>Ngày 3:</b> Chinh phục đỉnh Langbiang - Thác Datanla (Trượt máng) - Mua đặc sản mứt & Về lại
+                        điểm đón.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> Xe giường nằm cao cấp khứ hồi</li>
+                        <li><i class="fas fa-check"></i> Homestay view đồi thông cực chill</li>
+                        <li><i class="fas fa-check"></i> Vé tham quan các điểm trong lịch trình</li>
+                        <li><i class="fas fa-check"></i> 1 bữa tiệc BBQ + Rượu vang</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">1.800.000đ <span>/ người</span></div>
+
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Đà Lạt Mộng Mơ">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/dalat.webp">
+                        <input type="hidden" name="price" value="1800000">
+
+                        <div class="input-box">
+                            <span>Ngày khởi hành</span>
+                            <input type="date" name="date" required>
+                        </div>
+                        <div class="input-box">
+                            <span>Số lượng khách</span>
+                            <input type="number" name="guests" min="1" value="1">
+                        </div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer" style="background: #333; text-align: center; padding: 2rem; margin-top: auto;">
+        <div class="credit" style="font-size: 2rem; color: #fff;">
+            Created by <span>Levart Team</span> | All rights reserved!
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <script>
+        const dateInputs = document.querySelectorAll('input[type="date"]');
+        dateInputs.forEach(input => {
+            const today = new Date().toISOString().split('T')[0];
+            input.setAttribute('min', today);
+        });
+    </script>
+</body>
+
+</html>

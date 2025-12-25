@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết Tour - Nha Trang</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">LEVART</a>
+        <nav class="navbar">
+            <a href="index.html">Trang chủ</a>
+            <a href="all-tours.html">Tour nổi bật</a>
+            <a href="services.html">Dịch vụ</a>
+            <a href="contact.html">Liên hệ</a>
+            <a href="login.html">Đăng nhập</a>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-search" id="search-btn"></i>
+            <i class="fas fa-bars" id="menu-btn"></i>
+        </div>
+    </header>
+
+    <section class="tour-detail">
+        <h1 class="heading-title">Nha Trang - Thiên đường biển đảo</h1>
+
+        <div class="row">
+            <div class="col-image">
+                <img src="../Cuối kỳ/Image/nhatrang.jpg" alt="Nha Trang" class="main-img">
+                <div class="tour-info">
+                    <h3>Giới thiệu tour</h3>
+                    <p class="tour-long-desc">
+                        Nha Trang được mệnh danh là một trong những vịnh biển đẹp nhất thế giới. Hành trình này đưa bạn
+                        khám phá thế giới đại dương rực rỡ sắc màu qua hoạt động lặn ngắm san hô tại Hòn Mun, vui chơi
+                        thỏa thích tại thiên đường giải trí Vinpearl Land (VinWonders) vượt biển. Du khách còn được tham
+                        quan Tháp Bà Ponagar – công trình kiến trúc Chăm Pa cổ kính và tận hưởng dịch vụ tắm bùn khoáng
+                        nóng thư giãn. Sự kết hợp giữa biển xanh, cát trắng và nắng vàng tại đây chắc chắn sẽ làm say
+                        lòng bất cứ ai.
+                    </p>
+                    <br>
+                    <h3>Lịch trình chi tiết</h3>
+                    <p><b>Ngày 1:</b> Nhận phòng Resort - Tắm bùn khoáng Tháp Bà - Ăn tối hải sản.</p>
+                    <p><b>Ngày 2:</b> Khám phá VinWonders (Vinpearl Land) trọn gói vui chơi giải trí.</p>
+                    <p><b>Ngày 3:</b> Tour 3 đảo (Hòn Mun - Hòn Tằm) - Lặn ngắm san hô - Tiễn sân bay.</p>
+                    <br>
+                    <h3>Dịch vụ bao gồm</h3>
+                    <ul class="list-check">
+                        <li><i class="fas fa-check"></i> 2 đêm tại Resort 5 sao mặt biển</li>
+                        <li><i class="fas fa-check"></i> Vé vui chơi VinWonders không giới hạn</li>
+                        <li><i class="fas fa-check"></i> Buffet sáng + Tiệc hải sản tối</li>
+                        <li><i class="fas fa-check"></i> Xe đưa đón sân bay Cam Ranh</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-booking">
+                <div class="booking-card">
+                    <div class="price-tag">5.200.000đ <span>/ người</span></div>
+
+                    <form action="booking.html" method="GET">
+                        <input type="hidden" name="tourName" value="Nha Trang - VinWonders">
+                        <input type="hidden" name="image" value="../Cuối kỳ/Image/nhatrang.jpg">
+                        <input type="hidden" name="price" value="5200000">
+
+                        <div class="input-box">
+                            <span>Ngày khởi hành</span>
+                            <input type="date" name="date" required>
+                        </div>
+                        <div class="input-box">
+                            <span>Số lượng khách</span>
+                            <input type="number" name="guests" min="1" value="1">
+                        </div>
+                        <button type="submit" class="btn full-width">Đặt ngay</button>
+                    </form>
+
+                    <div class="support">
+                        <p><i class="fas fa-phone"></i> Hotline: 1900 1234</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer" style="background: #333; text-align: center; padding: 2rem; margin-top: auto;">
+        <div class="credit" style="font-size: 2rem; color: #fff;">
+            Created by <span>Levart Team</span> | All rights reserved!
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        const dateInputs = document.querySelectorAll('input[type="date"]');
+        dateInputs.forEach(input => {
+            const today = new Date().toISOString().split('T')[0];
+            input.setAttribute('min', today);
+        });
+    </script>
+</body>
+
+</html>
